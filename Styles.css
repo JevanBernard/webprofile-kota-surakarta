@@ -1,0 +1,219 @@
+/* Navigasi */
+nav {
+    background-color: #652C89;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+    display: flex;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+}
+
+nav ul{
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight:200;
+    font-size: 20px;
+}
+
+nav ul a:hover {
+    color: #c9a1e2;
+    font-weight: bold;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul ul {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #652C89; 
+    list-style: none; 
+    padding: 15px; 
+    margin-top: 0px;
+    border-radius: 0 0 5px 5px;
+    width: 350px;
+    gap: 10px;
+}
+
+nav ul ul a {
+    padding: 10px 20px; 
+    white-space: nowrap;
+    font-weight: normal;
+}
+
+nav ul li:hover ul {
+    display: block;
+}
+
+.logo-branding {
+    height: 60px;
+    width: auto;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+    gap: 10px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/View_of_the_front_yard_of_Manahan_Stadium.jpg/1920px-View_of_the_front_yard_of_Manahan_Stadium.jpg?20250203131454');
+    background-size: cover;
+    background-position: center;
+}
+
+header h1{
+    font-size: 70px;
+}
+
+header p{
+    font-size: 20px;
+}
+
+/* Main */
+main{
+    display: flex;
+    gap: 20px;
+    padding: 20px 100px;
+    text-align: justify;
+
+}
+
+main h2 {
+    font-size: 30px;
+    color: #652C89;
+}
+
+main h3 {
+    color: #652C89;
+}
+
+#content {
+    flex: 2.5;
+}
+
+aside {
+    flex: 1;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+figure {
+    margin: 0;
+    text-align: center;
+}
+
+img {
+    max-width: 100%; /* Gambar tidak akan lebih lebar dari containernya */
+    height: auto;
+    border-radius: 5px;
+}
+           
+figcaption {
+    color: #555;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+/* Sidebar */
+aside article h2 {
+    text-align: center;
+}
+
+aside article p{
+    text-align: center;
+}
+
+aside article figure {
+    max-width: 50%;
+    margin: auto;
+}
+
+aside .card header{
+    text-align: center;
+}
+
+aside .card section {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee; /* Garis pemisah */
+}
+aside table {
+    width: 100%;
+    border-collapse: collapse;
+}
+aside table th, aside table td {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+aside table th {
+    text-align: left;
+    font-weight: bold;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+footer {
+  padding: 20px;
+  color: white;
+  background-color: #652C89;
+  display: flex;
+  justify-content: space-around;
+}
+
+@media screen and (max-width: 1024px) {
+    main {
+        padding: 20px 40px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    main {
+        flex-direction: column;
+        padding: 15px;
+    }
+    aside {
+        order: 2;
+        align-self: center;
+    }
+    #content {
+        order:1;
+    }
+    nav {
+        padding: 15px;
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    header {
+        padding: 30px 30px;
+    }
+    header h1 {
+        font-size: 30px;
+    }
+    header p {
+        font-size: 14px;
+        text-align: justify;
+    }
+}
